@@ -4,11 +4,13 @@ import { jsPDF } from 'jspdf';
 import html2canvas from 'html2canvas';
 import './App.css';
 
+const API = process.env.REACT_APP_API_URL || 'https://resume-builder-backend-npm-start.onrender.com';
+
 // Create Auth Context
 const AuthContext = createContext();
 
 // API base URL
-const API = 'http://localhost:5000/api';
+// const API = 'http://localhost:5000/api';
 
 // PDF Export Function
 // Enhanced PDF Export Function with Multi-page Support
